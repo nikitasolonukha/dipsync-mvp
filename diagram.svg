@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#62758a"/></marker></defs>
+<rect width="1000" height="270" rx="18" fill="#f3f6fa"/>
+<g font-family="Arial,sans-serif" fill="#1e3347" font-size="16">
+<g transform="translate(30 94)"><rect width="160" height="80" rx="12" fill="#dbe9f5"/><text x="80" y="34" text-anchor="middle" font-weight="bold">CSV</text><text x="80" y="57" text-anchor="middle">12 SKU × 3 дня</text></g>
+<g transform="translate(230 94)"><rect width="175" height="80" rx="12" fill="#d9eae8"/><text x="87" y="34" text-anchor="middle" font-weight="bold">Python</text><text x="87" y="57" text-anchor="middle">Правила и расчёты</text></g>
+<g transform="translate(445 94)"><rect width="175" height="80" rx="12" fill="#e1e6f5"/><text x="87" y="34" text-anchor="middle" font-weight="bold">LLM + проверка</text><text x="87" y="57" text-anchor="middle">Опциональный ранг</text></g>
+<g transform="translate(660 94)"><rect width="150" height="80" rx="12" fill="#fff0d6"/><text x="75" y="34" text-anchor="middle" font-weight="bold">Сводка</text><text x="75" y="57" text-anchor="middle">JSON + TXT</text></g>
+<g transform="translate(850 94)"><rect width="120" height="80" rx="12" fill="#ccdff4"/><text x="60" y="34" text-anchor="middle" font-weight="bold">Telegram</text><text x="60" y="57" text-anchor="middle">Bot API</text></g>
+<g stroke="#62758a" stroke-width="2.5" marker-end="url(#a)"><path d="M190 134H224"/><path d="M405 134H439"/><path d="M620 134H654"/><path d="M810 134H844"/><path d="M317 180V222H735V180" fill="none" stroke-dasharray="6 5"/></g>
+<text x="520" y="246" text-anchor="middle" font-size="13">Если LLM выключена или ошиблась, используем правила</text>
+<text x="30" y="39" font-size="20" font-weight="bold">Учебный прототип · утренний отчёт менеджеру</text>
+</g></svg>
